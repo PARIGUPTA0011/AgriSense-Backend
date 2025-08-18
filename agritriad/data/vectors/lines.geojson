@@ -1,0 +1,19 @@
+{
+"type": "FeatureCollection",
+"name": "lines",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.712295428449394, 24.468609430346884 ], [ 75.748820223064186, 24.412889136625306 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.794165194228498, 24.221092531953442 ], [ 75.880620069072933, 24.193322304176835 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.121018240520073, 24.388866034732619 ], [ 75.302108584298495, 24.245425620194137 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.303540171563554, 23.895476542930083 ], [ 75.399989849975128, 23.703614100537383 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.181443449986901, 24.26947504427913 ], [ 75.270869989103147, 24.122166995774247 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.409615030187339, 24.312757188044383 ], [ 75.550251336914755, 24.320530784255169 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.250502127507616, 23.737949076312528 ], [ 75.063705307824961, 23.590960312229679 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.882812233065081, 23.700144794792163 ], [ 75.782601287228744, 23.646023935128618 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.953975850085271, 23.598652762115961 ], [ 75.848319714588669, 23.676288149084876 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.762738165355643, 24.44720606608746 ], [ 75.867148593687944, 24.544626516554754 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.888850851819797, 23.980310477814303 ], [ 75.969651220199736, 23.964101363292922 ] ] } },
+{ "type": "Feature", "properties": { "type": "road" }, "geometry": { "type": "LineString", "coordinates": [ [ 75.333414604057481, 24.15960141373316 ], [ 75.446338476998861, 23.991913608295878 ] ] } }
+]
+}

@@ -1,0 +1,61 @@
+{
+  "query": "Suggest crops and irrigation for this area and tell nearest facilities",
+  "bbox": [
+    75.0,
+    23.5,
+    76.0,
+    24.5
+  ],
+  "type": "GIS",
+  "final_answer": "Uncertain: Avg vegetation index ~ 0.54; mean slope 1.4°. Nearest point 0.0 km; nearest line 0.0 km. Farm cover in AOI ~ 15.1%. Recommended cropping: paddy (rainfed). | For this area, the recommended crops include maize (Zea mays) and cotton (Gossypium spp.). These crops are suitable for the local conditions and can be grown in the irrigated areas. Irrigation is recommended for the areas with a soil type of loam and a rainfall of 856.355 mm. The nearest facilities for irrigation are likely to be the nearby water bodies or irrigation facilities. | DES collects, disseminates and publishes statistics on diverse facets of agriculture and related ... National Portal of India india.gov.in › topics › agriculture › crops Crops| National Portal of India Details about the number of families having agricultural land are available. Facilities given to the farmers by the Chandigarh administration such as timely supply of inputs like pesticides, supply of adequate irrigation water from the deep-bore tube-wells etc. Icrisat data.icrisat.org › dld › src › crops.html Crops This file group has two files: 1. High yielding varieties The area , production ",
+  "consensus": {
+    "pair": [
+      1,
+      2
+    ],
+    "sim": 0.5086286067962646,
+    "pick": null
+  },
+  "A1_GIS": {
+    "text": "Avg vegetation index ~ 0.54; mean slope 1.4°. Nearest point 0.0 km; nearest line 0.0 km. Farm cover in AOI ~ 15.1%. Recommended cropping: paddy (rainfed).",
+    "conf": 1.0,
+    "meta": {
+      "facts": {
+        "eo_mean": 0.5394935607910156,
+        "slope_mean": 1.4019346237182617,
+        "dist_point_min_km": 0.0,
+        "dist_line_min_km": 0.0,
+        "points_in_aoi": 25,
+        "lines_in_aoi": 12,
+        "polys_in_aoi": 8,
+        "farm_cover_pct": 15.066727556843688
+      },
+      "labels": {
+        "dense vegetation": 0.07196883112192154,
+        "sparse vegetation": 0.04185776039958,
+        "bare soil": 0.02669619396328926,
+        "built-up": 0.08342087268829346,
+        "water presence": 0.058329205960035324,
+        "cropland likely": 0.04956328123807907,
+        "forest cover likely": 0.023797722533345222
+      },
+      "tabular": {
+        "district": "Demo",
+        "land_area_km2": 12321.0,
+        "forest_area_pct": 20.944631629880533,
+        "rainfall_mm": 856.3550775896825,
+        "soil": "loam"
+      }
+    }
+  },
+  "A2_LLM": {
+    "text": "For this area, the recommended crops include maize (Zea mays) and cotton (Gossypium spp.). These crops are suitable for the local conditions and can be grown in the irrigated areas. Irrigation is recommended for the areas with a soil type of loam and a rainfall of 856.355 mm. The nearest facilities for irrigation are likely to be the nearby water bodies or irrigation facilities.",
+    "conf": 0.7
+  },
+  "A3_Web": {
+    "text": "DES collects, disseminates and publishes statistics on diverse facets of agriculture and related ... National Portal of India india.gov.in › topics › agriculture › crops Crops| National Portal of India Details about the number of families having agricultural land are available. Facilities given to the farmers by the Chandigarh administration such as timely supply of inputs like pesticides, supply of adequate irrigation water from the deep-bore tube-wells etc. Icrisat data.icrisat.org › dld › src › crops.html Crops This file group has two files: 1. High yielding varieties The area , production ",
+    "conf": 0.65
+  },
+  "latency_s": 9.6162691116333,
+  "geo_id": "1083254303805699"
+}
