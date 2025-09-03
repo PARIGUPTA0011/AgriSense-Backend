@@ -161,7 +161,7 @@
 import os, json
 import numpy as np
 
-from ..config import ART, HF_TOKEN, TWILIO_SID, TWILIO_TOKEN, TWILIO_FROM
+from app.config import ART, HF_TOKEN, TWILIO_SID, TWILIO_TOKEN, TWILIO_FROM
 from .io_utils import save_json, timer
 from .lang import transcribe_and_translate, classify_query
 from .embed import get_encoder

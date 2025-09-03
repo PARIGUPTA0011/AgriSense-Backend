@@ -20,7 +20,7 @@ beautifulsoup4
 tldextract
 
 sentence-transformers
-llama-cpp-python==0.3.3
+# llama-cpp-python==0.3.3
 faster-whisper
 
 playwright
